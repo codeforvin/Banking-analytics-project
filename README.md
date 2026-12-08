@@ -78,7 +78,7 @@ Replace these with the results you have confirmed in your own notebook and dashb
 
 #Notebook
 ```bash
-git clone https://github.com/<your-username>/banking-risk-analytics.git
+git clone https://github.com/codeforvin/banking-risk-analytics.git
 cd banking-risk-analytics
 pip install pandas numpy matplotlib seaborn jupyter
 jupyter notebook notebooks/Bank_EDA.ipynb
